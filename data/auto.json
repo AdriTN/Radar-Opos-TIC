@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "id": "BOE-A-2026-25126",
+   "fuente": "BOE",
+   "fecha": "2026-11-30",
+   "tipo": "tramite",
+   "admin": "AGE",
+   "ambito": "ES",
+   "organismo": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+   "titulo": "Resolución de 24 de noviembre de 2026, del Instituto Nacional de Administración Pública, O.A., por la que se aprueba la relación provisional de personas admitidas y excluidas, se anuncia el lugar de celebración del ejercicio único y se designa al Tribunal calificador de los procesos selectivos de acceso en el Cuerpo de Técnicos Auxiliares de Informática, en el Cuerpo de Gestión de Sistemas de Informática y en el Cuerpo Superior de Sistemas y Tecnologías de la Información de la Administración del Estado, para el cambio de régimen jurídico del personal laboral fijo incluido en el Anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado, convocado por Resolución de 23 de diciembre de 2025.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25126",
+   "pdf": "https://www.boe.es/boe/dias/2026/11/30/pdfs/BOE-A-2026-25126.pdf",
+   "xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25126"
+  },
+  {
    "id": "BOE-A-2026-24218",
    "fuente": "BOE",
    "fecha": "2026-11-19",
@@ -202,17 +215,19 @@
   "2026-11-26",
   "2026-11-27",
   "2026-11-28",
-  "2026-11-29"
+  "2026-11-29",
+  "2026-11-30"
  ],
  "boc": {
   "anio": 2026,
-  "num": 239
+  "num": 240
  },
  "errores": [
   "Retribuciones del personal funcionario (AGE) · Ministerio de Hacienda · sueldo base: 2025: Solo se encontraron 0 grupos (se conserva el último dato válido)",
   "Retribuciones del personal funcionario (AGE) · Ministerio de Hacienda · complemento de destino: 2025: Nivel 30 fuera de rango (se conserva el último dato válido)",
   "Retribuciones del personal funcionario (Canarias) · Consejería de Hacienda · sueldo base: 2025: Solo se encontraron 2 grupos (se conserva el último dato válido)",
-  "Retribuciones del personal funcionario (Canarias) · Consejería de Hacienda · complemento de destino: 2025: Solo 0 niveles (se conserva el último dato válido)"
+  "Retribuciones del personal funcionario (Canarias) · Consejería de Hacienda · complemento de destino: 2025: Solo 0 niveles (se conserva el último dato válido)",
+  "Página · Canarias · Ofertas de empleo público: The operation was aborted due to timeout"
  ],
- "generado": "2026-11-29T14:17:18.841Z"
+ "generado": "2026-11-30T16:57:47.391Z"
 }

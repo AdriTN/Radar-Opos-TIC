@@ -43,6 +43,66 @@
    "tasas": [],
    "grupo": null,
    "fuente": "BOE"
+  },
+  "BOE-A-2026-25208": {
+   "id": "BOE-A-2026-25208",
+   "fecha": "2026-12-01",
+   "admin": "AGE",
+   "titulo": "Resolución 430/38470/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para el ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de las categorías de Técnico/a Titulado Medio en Informática, de Técnico/a Titulado Medio Prevención de Riesgos Laborales Nivel Superior, de Técnico/a Titulado Medio, de Trabajador/a Social, de Cocinero/a, de Controlador/a de Suministros, de Técnico/a Especialista de Sistemas y Tecnologías de la Información, de Técnico/a Superior Oficios, y de Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+   "plazas": [
+    "54 plazas de acceso libre",
+    "54 plazas",
+    "54 plazas",
+    "28 plazas"
+   ],
+   "tasas": [
+    23.33,
+    11.67,
+    15.57,
+    7.79
+   ],
+   "grupo": "A2",
+   "fuente": "BOE"
+  },
+  "BOE-A-2026-25209": {
+   "id": "BOE-A-2026-25209",
+   "fecha": "2026-12-01",
+   "admin": "AGE",
+   "titulo": "Resolución 430/38471/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de las categorías de Calefactor/a, de Carpintero/a, de Electricista, de Fontanero/a, de Grupo Auxiliar de la Función Administrativa, de Pintor/a, de Técnico/a Auxiliar de Sistemas y Tecnologías de la Información, de Técnico/a en Alojamiento, de Telefonista, de Celador/a, de Lavandero/a, de Limpiador/a, de Peón/a, de Pinche y de Planchador/a en la Red Sanitaria Militar.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+   "plazas": [
+    "204 plazas de acceso libre",
+    "204 plazas",
+    "204 plazas",
+    "90 plazas"
+   ],
+   "tasas": [
+    11.66,
+    5.83,
+    9.32,
+    4.66
+   ],
+   "grupo": "C2",
+   "fuente": "BOE"
+  },
+  "BOE-A-2026-25210": {
+   "id": "BOE-A-2026-25210",
+   "fecha": "2026-12-01",
+   "admin": "AGE",
+   "titulo": "Resolución 430/38472/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para ingreso, por promoción interna, a la condición de personal estatutario fijo en plazas de Grupo Auxiliar de la Función Administrativa, de Técnico/a Auxiliar de Sistemas y Tecnologías de la Información, de Lavandero/a, de Limpiador/a, de Planchador/a, de Peón/a y de Pinche en la Red Sanitaria Militar.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25210",
+   "plazas": [
+    "104 plazas"
+   ],
+   "tasas": [
+    5.83,
+    2.93,
+    4.66,
+    2.33
+   ],
+   "grupo": "C2",
+   "fuente": "BOE"
   }
  },
  "resultados": {}

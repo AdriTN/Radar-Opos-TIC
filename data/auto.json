@@ -1,6 +1,144 @@
 {
  "items": [
   {
+   "id": "BOE-A-2026-25210",
+   "fuente": "BOE",
+   "fecha": "2026-12-01",
+   "tipo": "convocatoria",
+   "admin": "AGE",
+   "ambito": "ES",
+   "organismo": "MINISTERIO DE DEFENSA",
+   "titulo": "Resolución 430/38472/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para ingreso, por promoción interna, a la condición de personal estatutario fijo en plazas de Grupo Auxiliar de la Función Administrativa, de Técnico/a Auxiliar de Sistemas y Tecnologías de la Información, de Lavandero/a, de Limpiador/a, de Planchador/a, de Peón/a y de Pinche en la Red Sanitaria Militar.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25210",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25210.pdf",
+   "xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25210",
+   "datos": {
+    "plazo": {
+     "dias": 20,
+     "tipo": "habiles",
+     "desdeSiguiente": true
+    },
+    "plazas": [
+     "104 plazas"
+    ],
+    "tasas": [
+     5.83,
+     2.93,
+     4.66,
+     2.33
+    ],
+    "titulacion": "7 El personal funcionario español de Organismos Internacionales podrá acceder al empleo público siempre que posea la titulación requerida y supere los correspondientes procesos selectivos.",
+    "enlaces": [
+     "http://administracion.gob.es",
+     "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+     "https://centrodeservicios.redsara.es/ayuda/consulta/IPS",
+     "http://administracion.gob.es/PAG/PID"
+    ],
+    "grupo": "C2"
+   },
+   "plazo": {
+    "dias": 20,
+    "tipo": "habiles",
+    "desde": "2026-12-01",
+    "fin": "2026-12-31",
+    "fuente": "texto"
+   }
+  },
+  {
+   "id": "BOE-A-2026-25209",
+   "fuente": "BOE",
+   "fecha": "2026-12-01",
+   "tipo": "convocatoria",
+   "admin": "AGE",
+   "ambito": "ES",
+   "organismo": "MINISTERIO DE DEFENSA",
+   "titulo": "Resolución 430/38471/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de las categorías de Calefactor/a, de Carpintero/a, de Electricista, de Fontanero/a, de Grupo Auxiliar de la Función Administrativa, de Pintor/a, de Técnico/a Auxiliar de Sistemas y Tecnologías de la Información, de Técnico/a en Alojamiento, de Telefonista, de Celador/a, de Lavandero/a, de Limpiador/a, de Peón/a, de Pinche y de Planchador/a en la Red Sanitaria Militar.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25209",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
+   "xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25209",
+   "datos": {
+    "plazo": {
+     "dias": 20,
+     "tipo": "habiles",
+     "desdeSiguiente": true
+    },
+    "plazas": [
+     "204 plazas de acceso libre",
+     "204 plazas",
+     "204 plazas",
+     "90 plazas"
+    ],
+    "tasas": [
+     11.66,
+     5.83,
+     9.32,
+     4.66
+    ],
+    "titulacion": "7 El personal funcionario español de organismos internacionales podrá acceder al empleo público siempre que posea la titulación requerida y supere los correspondientes procesos selectivos.",
+    "enlaces": [
+     "http://administracion.gob.es",
+     "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+     "https://centrodeservicios.redsara.es/ayuda/consulta/IPS",
+     "http://administracion.gob.es/PAG/PID"
+    ],
+    "grupo": "C2"
+   },
+   "plazo": {
+    "dias": 20,
+    "tipo": "habiles",
+    "desde": "2026-12-01",
+    "fin": "2026-12-31",
+    "fuente": "texto"
+   }
+  },
+  {
+   "id": "BOE-A-2026-25208",
+   "fuente": "BOE",
+   "fecha": "2026-12-01",
+   "tipo": "convocatoria",
+   "admin": "AGE",
+   "ambito": "ES",
+   "organismo": "MINISTERIO DE DEFENSA",
+   "titulo": "Resolución 430/38470/2026, de 19 de noviembre, de la Subsecretaría, por la que se convoca el proceso selectivo para el ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo en plazas de las categorías de Técnico/a Titulado Medio en Informática, de Técnico/a Titulado Medio Prevención de Riesgos Laborales Nivel Superior, de Técnico/a Titulado Medio, de Trabajador/a Social, de Cocinero/a, de Controlador/a de Suministros, de Técnico/a Especialista de Sistemas y Tecnologías de la Información, de Técnico/a Superior Oficios, y de Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25208",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25208.pdf",
+   "xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25208",
+   "datos": {
+    "plazo": {
+     "dias": 20,
+     "tipo": "habiles",
+     "desdeSiguiente": true
+    },
+    "plazas": [
+     "54 plazas de acceso libre",
+     "54 plazas",
+     "54 plazas",
+     "28 plazas"
+    ],
+    "tasas": [
+     23.33,
+     11.67,
+     15.57,
+     7.79
+    ],
+    "titulacion": "7 El personal funcionario español de Organismos Internacionales podrá acceder al empleo público siempre que posea la titulación requerida y supere los correspondientes procesos selectivos.",
+    "enlaces": [
+     "http://administracion.gob.es",
+     "https://ips.redsara.es/IPSC/secure/buscarConvocatorias",
+     "https://centrodeservicios.redsara.es/ayuda/consulta/IPS",
+     "http://administracion.gob.es/PAG/PID"
+    ],
+    "grupo": "A2"
+   },
+   "plazo": {
+    "dias": 20,
+    "tipo": "habiles",
+    "desde": "2026-12-01",
+    "fin": "2026-12-31",
+    "fuente": "texto"
+   }
+  },
+  {
    "id": "BOE-A-2026-25126",
    "fuente": "BOE",
    "fecha": "2026-11-30",
@@ -216,18 +354,18 @@
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "boc": {
   "anio": 2026,
-  "num": 240
+  "num": 241
  },
  "errores": [
   "Retribuciones del personal funcionario (AGE) · Ministerio de Hacienda · sueldo base: 2025: Solo se encontraron 0 grupos (se conserva el último dato válido)",
   "Retribuciones del personal funcionario (AGE) · Ministerio de Hacienda · complemento de destino: 2025: Nivel 30 fuera de rango (se conserva el último dato válido)",
   "Retribuciones del personal funcionario (Canarias) · Consejería de Hacienda · sueldo base: 2025: Solo se encontraron 2 grupos (se conserva el último dato válido)",
-  "Retribuciones del personal funcionario (Canarias) · Consejería de Hacienda · complemento de destino: 2025: Solo 0 niveles (se conserva el último dato válido)",
-  "Página · Canarias · Ofertas de empleo público: The operation was aborted due to timeout"
+  "Retribuciones del personal funcionario (Canarias) · Consejería de Hacienda · complemento de destino: 2025: Solo 0 niveles (se conserva el último dato válido)"
  ],
- "generado": "2026-11-30T16:57:47.391Z"
+ "generado": "2026-12-01T23:55:07.479Z"
 }

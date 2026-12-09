@@ -362,11 +362,12 @@
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
  "boc": {
   "anio": 2026,
-  "num": 245
+  "num": 246
  },
  "errores": [
   "Retribuciones del personal funcionario (AGE) · Ministerio de Hacienda · sueldo base: 2025: Solo se encontraron 0 grupos (se conserva el último dato válido)",
@@ -374,5 +375,5 @@
   "Retribuciones del personal funcionario (Canarias) · Consejería de Hacienda · sueldo base: 2025: Solo se encontraron 2 grupos (se conserva el último dato válido)",
   "Retribuciones del personal funcionario (Canarias) · Consejería de Hacienda · complemento de destino: 2025: Solo 0 niveles (se conserva el último dato válido)"
  ],
- "generado": "2026-12-08T16:45:50.273Z"
+ "generado": "2026-12-09T18:59:37.411Z"
 }

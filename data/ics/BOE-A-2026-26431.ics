@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar-Opos-TIC//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radar TIC · Resolución de 2 de diciembre de 202
+X-WR-TIMEZONE:Atlantic/Canary
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:BOE-A-2026-26431-2027-01-19-Fin-del-plazo@radar-opos-tic
+DTSTAMP:20261217T114225Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:⏰ Fin del plazo · Resolución de 2 de diciembre de 2026\, del In…
+DESCRIPTION:Resolución de 2 de diciembre de 2026\, del Instituto Nacional
+  de Gestión Sanitaria\, por la que se convoca proc…\nhttps://www.boe.es/d
+ iario_boe/txt.php?id=BOE-A-2026-26431
+URL:https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26431
+CATEGORIES:Plazo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏰ Fin del plazo · Resolución de 2 de diciembre de 2026\, del 
+ In…
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏰ Fin del plazo · Resolución de 2 de diciembre de 2026\, del 
+ In…
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

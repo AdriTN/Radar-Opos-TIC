@@ -418,10 +418,12 @@
   "num": 254
  },
  "errores": [
+  "BOE · sumario diario (API abierta): 2 días fallidos; último 2026-12-19: fetch failed",
+  "Texto oficial · age-cssti-2025: fetch failed",
   "Retribuciones del personal funcionario (AGE) · Ministerio de Hacienda · sueldo base: 2025: Solo se encontraron 0 grupos (se conserva el último dato válido)",
   "Retribuciones del personal funcionario (AGE) · Ministerio de Hacienda · complemento de destino: 2025: Nivel 30 fuera de rango (se conserva el último dato válido)",
   "Retribuciones del personal funcionario (Canarias) · Consejería de Hacienda · sueldo base: 2025: Solo se encontraron 2 grupos (se conserva el último dato válido)",
   "Retribuciones del personal funcionario (Canarias) · Consejería de Hacienda · complemento de destino: 2025: Solo 0 niveles (se conserva el último dato válido)"
  ],
- "generado": "2026-12-18T11:21:42.088Z"
+ "generado": "2026-12-19T10:48:18.574Z"
 }
